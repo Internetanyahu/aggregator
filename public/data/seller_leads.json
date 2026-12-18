@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T05:23:05.245183+00:00",
+  "generated_at": "2026-12-18T12:44:19.003193+00:00",
   "method": "Google News RSS indexing of public reporting and indexed public notices; no restricted-site scraping",
-  "count": 0,
+  "count": 36,
   "query_count": 39,
   "areas": [
     "\"Lake County\" Illinois",
@@ -53,165 +53,477 @@
     "Public FSBO listings",
     "Public real estate price reductions"
   ],
-  "errors": [
+  "errors": [],
+  "items": [
     {
-      "feed": "\"McHenry County\" Illinois · FSBO / owner-listed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22McHenry+County%22+Illinois+%28%22for+sale+by+owner%22+OR+FSBO+OR+%22owner+listed%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "More Than 2,400 Acres of Illinois Farmland Head to Auction in February 2026 - Successful Farming",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFBZZjdtMFgtNHB2Vy02am1qVTI3dGxSclEzWElLdHJVRlVZWFUzUjc1U1QyV0dIN3Nnbl9aZWRvN2YyR3g5X1RVTDBKUDc4TzNzS0VPNk0xWmVhRFNJMDhRN2dZVFJBT2syVktIb2lPYmFwenBYbDRmcmZVN25LbS04ZF9BUzR2aWhFZHRPUkdRY0lHWkVxZEptemxLMGZ6NGdNY3BBbGtKVWxOb3lmaXZn?oc=5",
+      "publisher": "Successful Farming",
+      "publisher_url": "https://www.agriculture.com",
+      "published_at": "Wed, 28 Jan 2026 08:00:00 GMT",
+      "description": "More Than 2,400 Acres of Illinois Farmland Head to Auction in February 2026 &nbsp;&nbsp; Successful Farming",
+      "source_query": "\"Will County\" Illinois · Auction / REO | \"Northern Illinois\" · Auction / REO",
+      "id": "63bfadfd432acc50a66a1f9ca4560195e230ea47dc9d58f799cb9863efeae165",
+      "retrieved_at": "2026-12-18T12:44:18.256426+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Lake County\" Illinois · Auction / REO",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Lake+County%22+Illinois+%28real+estate+auction+OR+REO+OR+%22bank+owned%22+OR+%22foreclosed+home%22%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "M5 developer loses downtown Sterling property to bank in foreclosure ruling: Court order - Shaw Local",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ3NVbDk5TEdaMDctM3JsUUc4OFY4WHFvTXpZdGlqTjJTMzdHUllHRmI3djE0R1hmZVVYQVJiMDRpVjBtb3VGX1JqVjBUdWdSMDZMV1hEcUpzR211QUR4YWowSFpzQmV5NFowalp1VjY2dHdBMkRIQkhPN21tUEFLc2I5bU1uT0w0ZGpPNHRMWTdCdTliQUp2bF9VOUNtRlhYblpPcTJOdEZsVmNLWkhJTkkxN1VobENsWjB2MWhOcThxOWZUUXlNWkx3UFlEYXhZLTdr?oc=5",
+      "publisher": "Shaw Local",
+      "publisher_url": "https://www.shawlocal.com",
+      "published_at": "Wed, 27 May 2026 07:00:00 GMT",
+      "description": "M5 developer loses downtown Sterling property to bank in foreclosure ruling: Court order &nbsp;&nbsp; Shaw Local",
+      "source_query": "\"Northern Illinois\" · Foreclosure / sheriff sale",
+      "id": "205197778219fae483cf0d20b946d5f1e4da248e8032593c1d0cca04e693e8e0",
+      "retrieved_at": "2026-12-18T12:44:18.378520+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Lake County\" Illinois · Tax sale / tax deed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Lake+County%22+Illinois+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+property+tax%22%29+%28house+OR+home+OR+parcel%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "A couple lost their home in a Cook County tax sale. A new law could change the system - NBC 5 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeEpNN1BGMmxBZjFTdXRQUWNjd0w1NDVGNWZFVlBTSVRmbzJONHdHNVd1OFpSa0VBWUhmaWRPd0FfeTN6RTVLWndwa1diRkRpcTRvX0NBLXlzM3ZkdnZUSVQtOGpPaGJFREd5Zk9ZUWNLMjRIbV9WRlVZRFMtVlVMY0MwbVhxbUNDUEROam5aRnZpUi1vSjFGbWFxTlhrVjV4VUF1SzFXaFlkZ213bWhpWGpfTWFVUzTSAb8BQVVfeXFMTW14Z1hsQ0dScndHdTRIVVRMRDlxN2c4UFJ5ek5wSi1KNWtfWHBWYU9IcHBNMVZjMTdsU0NNT3pWdERjVXVIbjZ3WUw3TUFaTGh1TkZBclphLUlGcVhMSFZLZDhnT09lYXpKZ3dtSVBwbjF4enQxVHlvTmtkWmFtdXAtUEx0cFdkdDQ3NDBvUHZpSVRnYnRSRWc4TU5QMHMzWk9VcUlsS2dtMl8zSUJvMHM3MFpsdkZvU3drMENyQms?oc=5",
+      "publisher": "NBC 5 Chicago",
+      "publisher_url": "https://www.nbcchicago.com",
+      "published_at": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "description": "A couple lost their home in a Cook County tax sale. A new law could change the system &nbsp;&nbsp; NBC 5 Chicago",
+      "source_query": "\"Cook County\" Illinois · Tax sale / tax deed | \"DuPage County\" Illinois · Tax sale / tax deed | \"Northern Illinois\" · Tax sale / tax deed",
+      "id": "4173dd9bd104a30b34a6afdb592b6cee7a4d5ceb3e9fc425a20020f25df53e68",
+      "retrieved_at": "2026-12-18T12:44:17.730730+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"McHenry County\" Illinois · Foreclosure / sheriff sale",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22McHenry+County%22+Illinois+%28foreclosure+OR+%22sheriff+sale%22+OR+%22judicial+sale%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Tax Sale Details 2025 Payable 2026 - Sangamon County Property Tax and E-Payment Information",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQelVzUmFfZkp6WWw2WmtCdlBYM0hJU25GTDdWcFYzbjhJeGVuaDBUdXdZZnF2VUVUcXdfQTlGZF82SDFSUElVb1Nrc09SZExoT0gteVVYektLcVVUVk8zellwaTA0OHdfak5ERThIXzE0NkZtTmwyNnRmc2I3MGhQTTN0eGNJQzlabEV6YjlXaWtvSGhOSHFBaWFaeTB1bEVtcDlldGNGQnQ3NFVqYVRxWW5wNWNIUEpxU1E?oc=5",
+      "publisher": "Sangamon County Property Tax and E-Payment Information",
+      "publisher_url": "https://tax.co.sangamon.il.us",
+      "published_at": "Wed, 16 Dec 2026 12:48:54 GMT",
+      "description": "Tax Sale Details 2025 Payable 2026 &nbsp;&nbsp; Sangamon County Property Tax and E-Payment Information",
+      "source_query": "Illinois county treasurer tax sales",
+      "id": "4e285a749a7233ea4805c5f8d7dd92c41fc54eb83692e80e80fbc8c6237ef5da",
+      "retrieved_at": "2026-12-18T12:44:18.602182+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Lake County\" Illinois · FSBO / owner-listed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Lake+County%22+Illinois+%28%22for+sale+by+owner%22+OR+FSBO+OR+%22owner+listed%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Sherrills Ford HOA Fee Jumps to $1,250 a Month, Homeowners Fear Foreclosure - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVNBM3NOYUtxYmlKZmllZG9UUi00T08zNkE1MGVRQmJmem9MNjZwQWU0OVc1ZWVUdUJNTGRJT1VDbU5iYXNtVHRUZ0NoTmRSMDZ0bl9pcXJHSHdaUUVKcl83T1l6anJ4VWltMzF0cnlwNHRSX01aRHJIN1RzWFA2MkZ6bVdCRmhQV04wVjcxSWsxbzhYVTZHRG5QaUMyZWFWWDlPaDhR?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Wed, 09 Dec 2026 14:05:56 GMT",
+      "description": "Sherrills Ford HOA Fee Jumps to $1,250 a Month, Homeowners Fear Foreclosure &nbsp;&nbsp; Hoodline",
+      "source_query": "\"Lake County\" Illinois · Foreclosure / sheriff sale | \"Kane County\" Illinois · Foreclosure / sheriff sale",
+      "id": "dc3d3174b31264d590093e57fa946d2fea34847509c875c4c1430135ce6485cc",
+      "retrieved_at": "2026-12-18T12:44:17.070753+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Lake County\" Illinois · Foreclosure / sheriff sale",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Lake+County%22+Illinois+%28foreclosure+OR+%22sheriff+sale%22+OR+%22judicial+sale%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "City Sues For Millions In Damages After ‘Worst Landowner’ Property Auction Fails - Block Club Chicago",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGFacWNLc1pXM3h0NzUxR0k3OEtQa0dhaThRZUg1RUVVVUNBQl9ZQ3B4NXZGTUluU25BR3o0ZWNaZzJzbkpkUlNGWkpTcjRKSDNERDVIUkltUUQ5dUpoU2RDNkRLOENSOUdsTl9CYXY0LXc4MXdzVDROVXhYZmg1XzFtMzI4UzgwVWcwRzY0RTgySVhFaGpiOVRaaWNmRHByQzAwUVV6dm56NnplWnBLVk1KSTdzbWsyaWYw?oc=5",
+      "publisher": "Block Club Chicago",
+      "publisher_url": "https://blockclubchicago.org",
+      "published_at": "Wed, 04 Feb 2026 08:00:00 GMT",
+      "description": "City Sues For Millions In Damages After ‘Worst Landowner’ Property Auction Fails &nbsp;&nbsp; Block Club Chicago",
+      "source_query": "\"Cook County\" Illinois · Auction / REO",
+      "id": "3d0eab2671c0bc0202789d3930318bd60ee417d88d3231c259abed33e170eef9",
+      "retrieved_at": "2026-12-18T12:44:17.705848+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Kane County\" Illinois · FSBO / owner-listed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Kane+County%22+Illinois+%28%22for+sale+by+owner%22+OR+FSBO+OR+%22owner+listed%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Commercial landlords avoid penalties amid Cook County’s twice-delayed property tax sale - Crain's Chicago Business",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaC05MGhXZ19GZXlBRThDOVJZUVpKaDkzSk03UE9pS2gwRzllV2xCZTRFSUphdkNYZFpZVVFXZDR4VEIzN0tIOEgxbERubzFBMjdVakREUnpIbHM0UTExSUVteVlWX3NfZ3NKUWdDTFlsYUdJWjh3QXRVSk1QMjZNQmpiOXNJMWRpdFdQcEU1QTRIbE15UWdvekxIdXpvN250WW5CS3o4U08?oc=5",
+      "publisher": "Crain's Chicago Business",
+      "publisher_url": "https://www.chicagobusiness.com",
+      "published_at": "Tue, 24 Mar 2026 07:00:00 GMT",
+      "description": "Commercial landlords avoid penalties amid Cook County’s twice-delayed property tax sale &nbsp;&nbsp; Crain's Chicago Business",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Foreclosure / sheriff sale",
+      "id": "9832693b40c05879efdb0c3605984829d6553394269925b0a982c92028b4a341",
+      "retrieved_at": "2026-12-18T12:44:17.705855+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Kane County\" Illinois · Auction / REO",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Kane+County%22+Illinois+%28real+estate+auction+OR+REO+OR+%22bank+owned%22+OR+%22foreclosed+home%22%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "More Than 2,200 Acres of South Dakota Farmland Scheduled for Auction This Week - Successful Farming",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDBZSzdTTjU3YjNRX2kwZ1pvelZaQ25LZlNTdmowczhlT1F5MVZWRUVWcWZsWkY1WDU2bF9uWjJWSkg1Q05pTk5QRVNSbEVtcTBqM0FBR2tGLVNfZ3Q1aENiN3hsZ09vT3NmUlVjR09OeTdvd3ZCMHZNY2hTS1N2OFljMVd3YUJGN0RKaDJhOVpjbDllMzdFVEdRSU5TdGVWRWtfX2hMNEl2Q1htbFNzQTdrcXBCUQ?oc=5",
+      "publisher": "Successful Farming",
+      "publisher_url": "https://www.agriculture.com",
+      "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "description": "More Than 2,200 Acres of South Dakota Farmland Scheduled for Auction This Week &nbsp;&nbsp; Successful Farming",
+      "source_query": "\"Lake County\" Illinois · Auction / REO",
+      "id": "83f3beaba50b129992d0c26edfe5fa69e972ec4ee5f5a2f41e8e6a30550edcb3",
+      "retrieved_at": "2026-12-18T12:44:17.184284+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Kane County\" Illinois · Tax sale / tax deed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Kane+County%22+Illinois+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+property+tax%22%29+%28house+OR+home+OR+parcel%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Illinois Changes Property Tax Foreclosure Process To Return Surplus Equity - National Mortgage Professional",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkFsNE5WUE55R2U1eGNhc3Q5cXJWTmhaeTF2TXlUdlpOX3IyQ21Gak8yMHBHRTE0bDhJYXR1OFZtVVpfaVllNzNuNXRNQXVDb2g0TnZzZVRlZ3I4QzVoeGdXOHFBUGtOWDZ1UmNQMl96emdSWVlqSmY3V3YtcTYtTHhHM3BnczhMRlAwR3BlVkNlaWp5NmFSVkZCQkxQZl9XNVFBVXNQWmJMUmRoRTVfRlUwa1ZzRnhD?oc=5",
+      "publisher": "National Mortgage Professional",
+      "publisher_url": "https://nationalmortgageprofessional.com",
+      "published_at": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "description": "Illinois Changes Property Tax Foreclosure Process To Return Surplus Equity &nbsp;&nbsp; National Mortgage Professional",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Foreclosure / sheriff sale | \"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "ea674906d898adfff0dcf04cde8c00f453f5a826f8fe15a790fc69d469380dff",
+      "retrieved_at": "2026-12-18T12:44:17.705820+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"McHenry County\" Illinois · Tax sale / tax deed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22McHenry+County%22+Illinois+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+property+tax%22%29+%28house+OR+home+OR+parcel%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "As Illinois revamps property tax sales, questions over repaying homeowners loom - Crain's Chicago Business",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmhlbmtlNkI3YU1DTTlWZWxNVkYwazVobWNtbWRsUmtqc2JtNERlbnRFaU85cTI5ejlDSlUyYngxOTFxeU9oVERzUDE2VkpRcmw1anZvVHg2dmZPN1NBOW8wR1ZoTXdYMmxYRHlmSkZqMmltRUZzMXdnOEp0NlBrSTM5YXlYMXlRUVBZelRZR24wNm1zVWk0YVFsYm1LenF6RkE?oc=5",
+      "publisher": "Crain's Chicago Business",
+      "publisher_url": "https://www.chicagobusiness.com",
+      "published_at": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "description": "As Illinois revamps property tax sales, questions over repaying homeowners loom &nbsp;&nbsp; Crain's Chicago Business",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "9039f53660654d558e71ad3ca49a72f343f63e4b8136b25d65c1fd0b9eaeb4f3",
+      "retrieved_at": "2026-12-18T12:44:17.705852+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"McHenry County\" Illinois · Auction / REO",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22McHenry+County%22+Illinois+%28real+estate+auction+OR+REO+OR+%22bank+owned%22+OR+%22foreclosed+home%22%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Judge rules Cook County owes homeowners for equity kept in property tax sales - Chicago Tribune",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX09CcFl3TFlZOVRjSXJMNUYzQkVwRFFNS3l6YVVpS0F2cDBBXzQ4THZUcDA2SGl2NkhjdmJZcENLcXNTUjBfa3lDZVJHeVNUbWNuaF9XOTA2U0tmcGViMUliRU9FOE1kUFAwUDZTc3hkZlZTaFBsU19JeEZuQ1pKRGZBSkdxU0tKZk05bGZ4cUQzSUpIb2JOckdHcnNOQQ?oc=5",
+      "publisher": "Chicago Tribune",
+      "publisher_url": "https://www.chicagotribune.com",
+      "published_at": "Tue, 12 May 2026 07:00:00 GMT",
+      "description": "Judge rules Cook County owes homeowners for equity kept in property tax sales &nbsp;&nbsp; Chicago Tribune",
+      "source_query": "\"Lake County\" Illinois · Tax sale / tax deed | \"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "910a5f6e584c87c8541972c252f6068a560a181495b9b0753e33307f34a8764f",
+      "retrieved_at": "2026-12-18T12:44:17.053146+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Kane County\" Illinois · Foreclosure / sheriff sale",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Kane+County%22+Illinois+%28foreclosure+OR+%22sheriff+sale%22+OR+%22judicial+sale%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Cook County liable for property tax sale violations, judge rules - WBEZ Chicago",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbXpkNWdkcWQyTER6RDd1REtyQV9MWDNDMU13dzZFNDd0am9sdmVJY3BkN1dfTUtPdTNZd0EzZXJzcmRQRXJyaDF4WEVUU0Rka0Q3aHVPTVRHNEFSal9Kb3NLbVhDZzAxN00wWmdxbHhyWGcyamdiakU1NUc0VkpULTNvQk9OVGdzWENYYmpB?oc=5",
+      "publisher": "WBEZ Chicago",
+      "publisher_url": "https://www.wbez.org",
+      "published_at": "Tue, 12 May 2026 07:00:00 GMT",
+      "description": "Cook County liable for property tax sale violations, judge rules &nbsp;&nbsp; WBEZ Chicago",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Foreclosure / sheriff sale",
+      "id": "a6856fcc81c65454d3fcc38730845deb760b7a3ec842c41005bf6712fd6a5a74",
+      "retrieved_at": "2026-12-18T12:44:17.705859+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Cook County\" Illinois · FSBO / owner-listed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Cook+County%22+Illinois+%28%22for+sale+by+owner%22+OR+FSBO+OR+%22owner+listed%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Illinois news in brief: Cook Treasurer says state law protects homeowners from losing equity through foreclosure; Cook County to hold budget briefings; ICE weekend arrests include two in Illinois; Fuel prices tick lower - The Center Square",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUGFQZUliNkc3aFpEMldPamxaeXdoT0F0VnV2OHAyZ0dUZU0zZ0Y2RXVIX1liTEhkUDRQbWpfYi11ZllvX3l5REkwQWEydExFR2pPWDhPYURpa2tfQTJzYzQ5M0ZEOW9SWkpYM2NTbi1jTDJ2VklkUXhsTDRlczJTZGs1SjFQM2dCTlRjYTdfTHB0VlYw0gGaAUFVX3lxTE1CUGFqMWliZTdUcnFHVlZvNG5xbWpRV1F4ZGRSdW1iRVVsUjFOUzJ2RmJ2eGZCM0hNc0l0a2R0OUVuQlBWc3lzVVJCVEpSR3kwVkZjSXRldDZNUWRla2dOWUd5Y2FGVWxUdTZianl3Wjd3NjB4OXFGLUtycmhDMmdqQWg2bi1vemZQbkpKXzRCME5jcS1EaVpobXc?oc=5",
+      "publisher": "The Center Square",
+      "publisher_url": "https://www.thecentersquare.com",
+      "published_at": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "description": "Illinois news in brief: Cook Treasurer says state law protects homeowners from losing equity through foreclosure; Cook County to hold budget briefings; ICE weekend arrests include two in Illinois; Fuel prices tick lower &nbsp;&nbsp; The Center Square",
+      "source_query": "\"Cook County\" Illinois · Foreclosure / sheriff sale",
+      "id": "cd2c147c1efc54c667804721879ff19f02b7149b886b0fc0bdadbaed2f718fa6",
+      "retrieved_at": "2026-12-18T12:44:17.710938+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Cook County\" Illinois · Foreclosure / sheriff sale",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Cook+County%22+Illinois+%28foreclosure+OR+%22sheriff+sale%22+OR+%22judicial+sale%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Crown Hill Cemetery Land Auction Set Amid Remains Dispute - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRV9RRUZUdV9BTjI2U3N2ZGNCQTdRZ3FoQ1NlVEdoY0lKeHdReFNRVldvUkVyR3pfSndreGkwWXhZN3dBX2d0Y0phTFQ0R3hNZ0JFbG5SWnRfOHNUSzd5UUppVUdzWTkyQ3ozT2F0b3Zpa3BudFJvOXlITHl6Mmd6bXNMMXFoek5tdEp0UjRjNkxBUUxJcEdWaUpQcHU3ODN2WHhkejZB?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "description": "Crown Hill Cemetery Land Auction Set Amid Remains Dispute &nbsp;&nbsp; Hoodline",
+      "source_query": "\"Lake County\" Illinois · Auction / REO | \"McHenry County\" Illinois · Auction / REO | \"Kane County\" Illinois · Auction / REO | \"DuPage County\" Illinois · Auction / REO",
+      "id": "ccba11dacf8de655f3f3716ab4d4e1f3022a02529f007fbd2f3d07e310a0445b",
+      "retrieved_at": "2026-12-18T12:44:17.184289+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"DuPage County\" Illinois · FSBO / owner-listed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22DuPage+County%22+Illinois+%28%22for+sale+by+owner%22+OR+FSBO+OR+%22owner+listed%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Priceline Inventor Faces Foreclosure at Historic Murray Hill Townhouse - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZVFTRHVBODBTR1VRU1pJRDFCdmhZb3pXMFNYR1FOTXJoYUNZbFVmUm5SVVJVbUhTZzFpRzc4TVVJSExrM01OTS1Ld296RlE5SEFyenNUYnlmR0hMdTZyd2dLYWZiR2wzUGxKM3U5TENYbzJlbnZqSE1uYl9uRnZWS1FJdUVxTFk1WVJBc0ZNS2V5Z2JVSnJUbFNnQ0tIS0dZdVE?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Thu, 17 Dec 2026 16:11:54 GMT",
+      "description": "Priceline Inventor Faces Foreclosure at Historic Murray Hill Townhouse &nbsp;&nbsp; Hoodline",
+      "source_query": "\"McHenry County\" Illinois · Foreclosure / sheriff sale | \"Lake County\" Illinois · Foreclosure / sheriff sale | \"Kane County\" Illinois · Foreclosure / sheriff sale | \"DuPage County\" Illinois · Foreclosure / sheriff sale | \"Will County\" Illinois · Foreclosure / sheriff sale",
+      "id": "889da31fbd9daa1be7aedfe3c2e619feba34dffc88c06056f20e29dd0af0feca",
+      "retrieved_at": "2026-12-18T12:44:17.034646+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Cook County\" Illinois · Auction / REO",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Cook+County%22+Illinois+%28real+estate+auction+OR+REO+OR+%22bank+owned%22+OR+%22foreclosed+home%22%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Plans are underway to end Cook County’s property tax sales - WBEZ Chicago",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTlwQzRVR2NnczhGSFVvUnNRUUdjS3Awc0JrUVN4S0tRTHNjWUtxU3BObzUwOUNVNExmTDdCWlhYNXZfNDFUejQ5T05ydnNvY0FSN3BxS0xrUnBaeVhHRUJBdDZNcFUtZVFEY0U3UXREUGUyTHZBZnlNVm02QlBoNGkzOGROazlpdnZUQU12OWR2ZTRwYk1IejU2RWdfV0w4ZFBJWFg2X1p1cTl5dWszOHBKUVhqQklQOXRER2RhM0VSVU5GR1kxMnpCS3VOeldodWltMmFR?oc=5",
+      "publisher": "WBEZ Chicago",
+      "publisher_url": "https://www.wbez.org",
+      "published_at": "Thu, 12 Feb 2026 08:00:00 GMT",
+      "description": "Plans are underway to end Cook County’s property tax sales &nbsp;&nbsp; WBEZ Chicago",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Foreclosure / sheriff sale | \"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "cb2349347f29077d33eab63ab93beddb01cb3509e19ba08411b19662e203c562",
+      "retrieved_at": "2026-12-18T12:44:17.705840+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"DuPage County\" Illinois · Foreclosure / sheriff sale",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22DuPage+County%22+Illinois+%28foreclosure+OR+%22sheriff+sale%22+OR+%22judicial+sale%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Wacker Drive tower landlord hit with $236M foreclosure lawsuit - Crain's Chicago Business",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOandqZWtWV2NWR25YRDlkWW9lbzJlVUtCa2lDa29zMHk3ZlpXMGRPNThGdDlFSDhHcmdGV1dXbUs1UEd1cl90eVV2WkpKMHo2VzB1akxYTkQ4REFvU3JhSGhnRUk4aF9HQW9TMDBLVTRiVzItNDBZa2hNQm8wUzFYa2xVN1lpNXppdE9JTG02dGROdVBXY21r?oc=5",
+      "publisher": "Crain's Chicago Business",
+      "publisher_url": "https://www.chicagobusiness.com",
+      "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "description": "Wacker Drive tower landlord hit with $236M foreclosure lawsuit &nbsp;&nbsp; Crain's Chicago Business",
+      "source_query": "\"Cook County\" Illinois · Foreclosure / sheriff sale",
+      "id": "0ace3c0e2f26ad22db10151bad51423ad324b4f8ef1a48905e3d29d58b388a05",
+      "retrieved_at": "2026-12-18T12:44:17.710975+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Cook County\" Illinois · Tax sale / tax deed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Cook+County%22+Illinois+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+property+tax%22%29+%28house+OR+home+OR+parcel%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Cook County Treasurer Maria Pappas’ Historic Property Tax Sale Reform Legislation Passes in Illinois /General Assembly - lawndalenews.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUZWUkdlall0Qy1scVJhMlRmUFp3SlNiM0t0dVhxOVBjbDd6V3YxZFMzeXhvRk9Ed1pCN1REdGd6YXRFOG5UVTQ3Vk1kX2dXUG5pOWFUbjhZZHFQMFMyd1U0bm1HcU1Rb2o2aXBRdm1NekhFeXozUjV5d1RFUmQ3ZF9WbGpnNWlMSzJEWEtoblEtREpPaVl2SGJmVTN5OExFM1dXZEJsQWdMMHRGMWpHMjlYMDNYcVQ0LW9RUzdHbUQ2cDBURzhsQWotNkpjNWZPSlc4QldNa1RtWmpael85YjNQX0taWW53?oc=5",
+      "publisher": "lawndalenews.com",
+      "publisher_url": "http://www.lawndalenews.com",
+      "published_at": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "description": "Cook County Treasurer Maria Pappas’ Historic Property Tax Sale Reform Legislation Passes in Illinois /General Assembly &nbsp;&nbsp; lawndalenews.com",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Foreclosure / sheriff sale | \"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "58e47c0c18cef9682b343e17c977f044f8b50590cd0c0edc8906acb7335c9afc",
+      "retrieved_at": "2026-12-18T12:44:17.705844+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"DuPage County\" Illinois · Tax sale / tax deed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22DuPage+County%22+Illinois+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+property+tax%22%29+%28house+OR+home+OR+parcel%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Pope Valley's Aetna Springs Land Heads to Auction Over $31.9M Debt - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUdpRkdobEN5UWhJZFprR1VTYXZ3enFfNzB5Sk41ZkxpN2I4Z1lBU3Foa19EekdqQmEtdHZwSHF2b2xOOV9JRGs1Z2tMRnAzTk1zdWxhWjkwNkRRd3NIWWlQSHJkREF0LTY3QVY3TDVzcTVkZnVHT3doX0lsbHpuMHU4aHk0RWxEWjI3eGxLMXBqNEpvSmJxdHp5WQ?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Sun, 25 Oct 2026 07:00:00 GMT",
+      "description": "Pope Valley's Aetna Springs Land Heads to Auction Over $31.9M Debt &nbsp;&nbsp; Hoodline",
+      "source_query": "\"Lake County\" Illinois · Foreclosure / sheriff sale | \"DuPage County\" Illinois · Auction / REO",
+      "id": "2fb390e3480d8c24b2f5eb786c803c6c04846d6087075fc76183459c13cc0d64",
+      "retrieved_at": "2026-12-18T12:44:17.070741+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"DuPage County\" Illinois · Auction / REO",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22DuPage+County%22+Illinois+%28real+estate+auction+OR+REO+OR+%22bank+owned%22+OR+%22foreclosed+home%22%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Home Foreclosures Spike In CA — See Where It's Happening The Most - Patch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR2oxZEhhVU5uYzRvRHB2X2ItYVBRamNBYmtxeE54eW9ERE52NnpnclNGZnBPcFpySWpkYTNhUXF6eGlCRE5QM3RfdFZ4alBmTWt5RzkxN1hGY0Y3SlhJQW1mUlZJdjROZW0xbzNXeno0LTEtTE96aUEwS0o5QVNsN3RFeXByZ0l2R0VfV3ZabENMWVR0VXJHelFR?oc=5",
+      "publisher": "Patch",
+      "publisher_url": "https://patch.com",
+      "published_at": "Sat, 25 Jul 2026 07:00:00 GMT",
+      "description": "Home Foreclosures Spike In CA — See Where It's Happening The Most &nbsp;&nbsp; Patch",
+      "source_query": "\"Lake County\" Illinois · Foreclosure / sheriff sale",
+      "id": "2b84be5a9d5b67a376b2efaf4ee98b5e9813be18a2d37fe8d9297c8b909d3fd2",
+      "retrieved_at": "2026-12-18T12:44:17.070697+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Will County\" Illinois · FSBO / owner-listed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Will+County%22+Illinois+%28%22for+sale+by+owner%22+OR+FSBO+OR+%22owner+listed%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Geswein Farm & Land to auction 1,478 acres in Illinois and Indiana near Beecher, Manteno, Grant Park - Shaw Local",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTThycmhGWWRJYUtlWmdrVDFsXzRCTjJ2eG5hLUFORm9BLXA3eWVYWi00OWxQcVhNTno1X2t5Zko0eEFwNVpnZlRhVlMxN1E3Y1VES01rOENidmU4a1FCWTdnUkdOU0N5ZVBmMlVJeG1XRWRaTmFQWW1qdk95S2d1SnhJazM1YkRUSHllak00OGMtTnB4T0hhQ1dYLUlfT0F5OGpXNWtsZ21WQ3c1OHdaczlfNllzc0F0MjlnY3VJdEVLLTFZWVhzRndyNEw0YVh4Y2YwOQ?oc=5",
+      "publisher": "Shaw Local",
+      "publisher_url": "https://www.shawlocal.com",
+      "published_at": "Sat, 08 Aug 2026 07:00:00 GMT",
+      "description": "Geswein Farm & Land to auction 1,478 acres in Illinois and Indiana near Beecher, Manteno, Grant Park &nbsp;&nbsp; Shaw Local",
+      "source_query": "\"Northern Illinois\" · Auction / REO",
+      "id": "d80ed4c811b2db959c061bcfaa1aab8f61120259a67bb73a3106621f72ed8b40",
+      "retrieved_at": "2026-12-18T12:44:18.410741+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Will County\" Illinois · Auction / REO",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Will+County%22+Illinois+%28real+estate+auction+OR+REO+OR+%22bank+owned%22+OR+%22foreclosed+home%22%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Treasurer Pappas Announces the Fewest Number of Cook County Homes and other Properties Eligible for Tax Sale in Decades - Suburban Chicagoland",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUVY5WXQyOWhUWWdBdURHZTJ1aGFISkxlWi1XdXU4ajZkbkJ1M3pZRUt5bjlCZXhRQUF5ZlhsdDlPVGtJazYzZ3JWMUpqMDFnZnNYbFVqdjZrWDh0d293WkNVckc3TXRDUEJ4ODdqbGlVZUtDS2dOcGotLXQ1S3FJUkc4R1BYTjI1U3pBRFUxWU5scU1OanIwR04yUFVjaXIxUDNVZ1IyM2QteUJ5VUszMWp0RnVNRTUybjU1MTdvQ0hMLTFXd1dvOXdyN0ZpWENUU085Z1lDTlRXaUlWTDFkSFlrTW9qZ0J1Ymx4MGR5dkJRSEhFS2c?oc=5",
+      "publisher": "Suburban Chicagoland",
+      "publisher_url": "https://suburbanchicagoland.com",
+      "published_at": "Sat, 07 Nov 2026 08:00:00 GMT",
+      "description": "Treasurer Pappas Announces the Fewest Number of Cook County Homes and other Properties Eligible for Tax Sale in Decades &nbsp;&nbsp; Suburban Chicagoland",
+      "source_query": "\"Kane County\" Illinois · Tax sale / tax deed | \"Cook County\" Illinois · Tax sale / tax deed | \"Will County\" Illinois · Tax sale / tax deed",
+      "id": "242c11d2f08102cf6cfa43e0a54419a89a9c224648f3c76988ef76ea4b85660b",
+      "retrieved_at": "2026-12-18T12:44:17.332612+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Will County\" Illinois · Tax sale / tax deed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Will+County%22+Illinois+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+property+tax%22%29+%28house+OR+home+OR+parcel%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Treasurer Maria Pappas: Cook County Tax Sale Begins December 15; Property Owners Have Just Over a Week to Pay Their Late Taxes - Suburban Chicagoland",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPc3hIajBDMzVVbkVVbU5jUGtGVFlUS0NxM1VPRERyVnIzamE1T25CbHBFTWZoQXNZMmRPSWJqYXNGZzFGUWxmTldMMUNYNkEzLV9RZmhxZlg2LVhobnBXNmg2d0JWV1pveTBKcklPbWxVY3MxZmNYSXJEcGE3UHFuSktZa0Rnb0NiNWdWYU1xVlppWG02NU01R0U3cWQ3b05samVudnN4VG9GVHc0aV9TbnVoLUc4T3N5VFAydkZwVTA3U2hlX2IxZGVFZTlneDN3czU1TGFET0I1TUs0MXhva3lGbkJYNDFaajE1MU1wdUNUUFhCX2dHYTd1N0k?oc=5",
+      "publisher": "Suburban Chicagoland",
+      "publisher_url": "https://suburbanchicagoland.com",
+      "published_at": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "description": "Treasurer Maria Pappas: Cook County Tax Sale Begins December 15; Property Owners Have Just Over a Week to Pay Their Late Taxes &nbsp;&nbsp; Suburban Chicagoland",
+      "source_query": "\"Will County\" Illinois · Tax sale / tax deed",
+      "id": "be3ab6cafcc60000e0edb3bbdbd25e05a6baddfbada817013295a2f04362a6a1",
+      "retrieved_at": "2026-12-18T12:44:18.014491+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Will County\" Illinois · Foreclosure / sheriff sale",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Will+County%22+Illinois+%28foreclosure+OR+%22sheriff+sale%22+OR+%22judicial+sale%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "One Illinois county charts its own path on property tax sales - Crain's Chicago Business",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWlSeVVReHhBMnYxcGR5Y09EZHc2cTgzTmFqLXVWaU1BYm1sVUF6YWMzOWNpMUtHOFRKaVNraWZNekZEYWN5N3R4SkhTb0NmQ1Q1TFBTaVQtWVBWYjFzSGcwQ25WNS1sQjZjQTA1NlYxNVEyR2syblYzMjRPNWNfRDZHeVFJcUtyQnczWk5nRXFQeVFrZWdCLVBCQWNjVEJDMFZJZVFFQVlIdmgwMVg1aW5B?oc=5",
+      "publisher": "Crain's Chicago Business",
+      "publisher_url": "https://www.chicagobusiness.com",
+      "published_at": "Mon, 22 Dec 2025 08:00:00 GMT",
+      "description": "One Illinois county charts its own path on property tax sales &nbsp;&nbsp; Crain's Chicago Business",
+      "source_query": "\"Northern Illinois\" · Tax sale / tax deed | \"Northern Illinois\" · Auction / REO",
+      "id": "453e31a8247082bcdb572037ac294ea14c82b46efea670c18eacf405030b29f7",
+      "retrieved_at": "2026-12-18T12:44:18.304032+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Northern Illinois\" · Tax sale / tax deed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Northern+Illinois%22+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+property+tax%22%29+%28house+OR+home+OR+parcel%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Illinois county updates property tax sale rules after court warnings - Illinois Policy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGlGTUlwX01oOVc0UGEtWDJmWmtNblVTWjdESWtZbVB5SlJIQWtBYjdVWmtQQ0d1WVM3d2lEYklGN0ZSMkZVZXNYSmxnU0RKZk1pNXFjc2xXOXRULWJHbkhFeTkxcEFjUEVpcmlQMW56ZlZoOEttOWEtcFRTRnZWUlZ0bmY3R2R4aVpERzJIUGFkT2FJejB4TXdwdjZyMWFpaGc?oc=5",
+      "publisher": "Illinois Policy",
+      "publisher_url": "https://www.illinoispolicy.org",
+      "published_at": "Mon, 12 Jan 2026 08:00:00 GMT",
+      "description": "Illinois county updates property tax sale rules after court warnings &nbsp;&nbsp; Illinois Policy",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Foreclosure / sheriff sale | \"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "744a06b820158c8b9a881db407a197fdb23b9048145d32c5e41baa465b726cde",
+      "retrieved_at": "2026-12-18T12:44:17.705870+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Northern Illinois\" · Foreclosure / sheriff sale",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Northern+Illinois%22+%28foreclosure+OR+%22sheriff+sale%22+OR+%22judicial+sale%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Cook County liable for property tax sale violations, judge rules - Chicago Sun-Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN21NYVY4TlkyMlQ1UHZsUXd5YnZGUldWekRPc240MWNqbWlqWEh5bk9kdlQ3bFFTSm5RU3paZnhBUzJjTmRod3owbEtLTnZfUVh3cDlZTTVXRmV6cjBxN010dDhieExrQW91eTRjUmppMlpZbVh0Ml9QbEpITTl3dmxWUDlYMGlrZmVxZXBjXy1MenBBVGFraQ?oc=5",
+      "publisher": "Chicago Sun-Times",
+      "publisher_url": "https://chicago.suntimes.com",
+      "published_at": "Mon, 11 May 2026 07:00:00 GMT",
+      "description": "Cook County liable for property tax sale violations, judge rules &nbsp;&nbsp; Chicago Sun-Times",
+      "source_query": "\"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "4d2c4c85b893b52e6d9e88c54393ffc2bf9c02b20cd622ce196c8d6d3d53cf8e",
+      "retrieved_at": "2026-12-18T12:44:17.730747+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Northern Illinois\" · FSBO / owner-listed",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Northern+Illinois%22+%28%22for+sale+by+owner%22+OR+FSBO+OR+%22owner+listed%22%29+%28house+OR+home+OR+property%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "Judge Finds Cook County Liable for Unconstitutional Property Tax Sale System - Law.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2NIcVhBNXBWeW5WMUtxdEhkSWlCbFJueVNZZkpSWWtyNmtIRUpsdzR1cmk4dEJXT0tueldLX3MyaGlmSktPZGFNZTFaX2xkbWw1eVk2NTgyVUlDU3lpcFBqWGZMZFo4MC1qZEFpM3VBRmFCWkt5bjZfRHdGdG4wcWhneFpUNS11M3IyOG9FLUIxRWtBQ0tvQU1DaVVRTGd6WW9LSFlRM3VuY1htc2R5VTNnMFg?oc=5",
+      "publisher": "Law.com",
+      "publisher_url": "https://www.law.com",
+      "published_at": "Mon, 11 May 2026 07:00:00 GMT",
+      "description": "Judge Finds Cook County Liable for Unconstitutional Property Tax Sale System &nbsp;&nbsp; Law.com",
+      "source_query": "\"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "77a9d0d242bf9813406e0e348f19fbf417f6aff9d8b462e886e27e8c4d00d562",
+      "retrieved_at": "2026-12-18T12:44:17.730760+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "\"Northern Illinois\" · Auction / REO",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Northern+Illinois%22+%28real+estate+auction+OR+REO+OR+%22bank+owned%22+OR+%22foreclosed+home%22%29&hl=en-US&gl=US&ceid=US:en"
+      "title": "More Than 3,600 Acres of Illinois Farmland Head to Auction in December 2026 - Successful Farming",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOblFKS2liSkU2T2UwZ29meDFqNUNfdWNKSHpReUdRckdZWU51WmdQTzc0ZldEeDZxaHJTbGxQTVpwRmtNR1pOVTF5cHdoRjdHUUxpV29IVlJULTQtaGZDN0ZGVlFXZjlKdHJXdHZfUVVDSUJoSU1PdnBUTUpzR0pVTGxPZ05ubFRrSnR3ZERSVUQtMUxoMUlRdlE0T0pwMFR0aVgzaTdZNWlzM0tWQmNaVXFn?oc=5",
+      "publisher": "Successful Farming",
+      "publisher_url": "https://www.agriculture.com",
+      "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "description": "More Than 3,600 Acres of Illinois Farmland Head to Auction in December 2026 &nbsp;&nbsp; Successful Farming",
+      "source_query": "\"McHenry County\" Illinois · Auction / REO | \"Northern Illinois\" · Auction / REO",
+      "id": "05ca5c0d027710251bb7c2dec108317496b07dc81e62e0f16210f05468447f68",
+      "retrieved_at": "2026-12-18T12:44:17.441380+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "Illinois county treasurer tax sales",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3A%2A.il.us+%28%22tax+sale%22+OR+%22tax+deed%22+OR+%22delinquent+taxes%22%29+property&hl=en-US&gl=US&ceid=US:en"
+      "title": "Chip and Joanna Gaines Land Buyer for $2.7M Waco Castle After 2023 Auction Flop - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjkzdm1RTDZtU0ZKWnp4VDJadVk4YzVXSTVadVdFOUdKLXNHOXpqWTQ1VV9mOWpEOGZPblAyemQtNkM4Ni1yc1g2VXdQaDZNQ2cyYmFwMVBQUFVsOVNIU25LX0V4djJGMlVXYWEwZHNseExoSXVtVnNFUWQwcVBucXVVd3dvenh6LXEtNXRoaTVER2M2cTRLbUpjanlsOGZ5RU5VV2xIWU96Z25z?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "description": "Chip and Joanna Gaines Land Buyer for $2.7M Waco Castle After 2023 Auction Flop &nbsp;&nbsp; Hoodline",
+      "source_query": "\"Lake County\" Illinois · Auction / REO | \"McHenry County\" Illinois · Auction / REO | \"Kane County\" Illinois · Auction / REO | \"DuPage County\" Illinois · Auction / REO | \"Will County\" Illinois · Auction / REO",
+      "id": "f68f5b3409f0ddb85efd8c27160ecc906c287c508deb7b6eda0b78193b606c7f",
+      "retrieved_at": "2026-12-18T12:44:17.184278+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "Illinois official foreclosure notices",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ail.gov+%28foreclosure+OR+%22sheriff+sale%22%29+property&hl=en-US&gl=US&ceid=US:en"
+      "title": "Northern Illinois Land Bank to auction seven properties - Freeport Journal-Standard",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1VuMFZqTzhjRUlfLTc4X2VMSGxCejZNMmRaQkdPWTdMOHczY1l5LVJnb3VmUnIzLTVzcUJQSURzMXJZNDZpS0JQZXA0X3N1RTJtZVlTX3VNX0tmZkJTQmYwa0VkZ0t3SEJPcWpBdFMta3JCN1lXN3ppU0pabEFzUk5jMnVSSTNYQXNYaE5vN2VkWWVmcE0yNVJxQ3hza053NGxGdXBBQmJBSmItMVd0OU5yWDVXR0o1eDJr?oc=5",
+      "publisher": "Freeport Journal-Standard",
+      "publisher_url": "https://www.journalstandard.com",
+      "published_at": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "description": "Northern Illinois Land Bank to auction seven properties &nbsp;&nbsp; Freeport Journal-Standard",
+      "source_query": "\"Northern Illinois\" · Auction / REO",
+      "id": "67d4312a93a14373deec98f656260fb79786a83ca32b403b25640b4178b3a119",
+      "retrieved_at": "2026-12-18T12:44:18.410694+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "HUD homes",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ahud.gov+homes+for+sale+Illinois+HUD+homes&hl=en-US&gl=US&ceid=US:en"
+      "title": "Feldman's Marquand Penthouse Set for Foreclosure Auction - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVHlBWkliaXJTZjItTEw5dy1FdFNVaE1fN0k3ZVdEckdBTExVVTRGNmxyX1UyNWNLTkJ2a2I1eGtub2NjSnNiSzY3S3Fmc2NuNlJzM1pid0NmWENDN0NOakVwckMxZ0xCX1E0TmVTVEdTWFh3N3JNZWNMWXAwX1lwZE02N2Vydk9NTUFaa0t2VQ?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "description": "Feldman's Marquand Penthouse Set for Foreclosure Auction &nbsp;&nbsp; Hoodline",
+      "source_query": "\"Lake County\" Illinois · Foreclosure / sheriff sale | \"Lake County\" Illinois · Auction / REO | \"Kane County\" Illinois · Foreclosure / sheriff sale | \"McHenry County\" Illinois · Auction / REO | \"Kane County\" Illinois · Auction / REO | \"DuPage County\" Illinois · Auction / REO | \"Will County\" Illinois · Auction / REO",
+      "id": "58be1056e5fb9c9c37ffb379cb282edc862e6ad8a7303805ad2d317460ba1e95",
+      "retrieved_at": "2026-12-18T12:44:17.070747+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "Illinois court foreclosure notices",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aillinoiscourts.gov+foreclosure+property+sale&hl=en-US&gl=US&ceid=US:en"
+      "title": "A Near Record Low Number of Cook County Properties Face the Annual Tax Sale. That's Good News for Homeowners - Suburban Chicagoland",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVDItcC1YTXBiVFZLNmRINzZqTEczbGxrRlBva3prVm12a0wzVUJNM1JVZlJFYzRiQUlWWjZzRlFjRVhhWnpoOTV1T0ktZFZkRnRtdDM2M2tqWlBXSzdsTUFFeHFKRmlneEVlQzFablVVUVB4Ui1CRWl5YURYY21lRDFkazdmcDFhV095dmp3NVFMVngtczJvMy16VURPaFllUXNNVHNuc0RSX09KNnRGQjNmdlBJWGdMR3N6eVNNbTU1c1hvVVQzV3ZiQ3Q4UmtHYzk4YmJWdE1uQThsMU5xYm1HSkg?oc=5",
+      "publisher": "Suburban Chicagoland",
+      "publisher_url": "https://suburbanchicagoland.com",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "description": "A Near Record Low Number of Cook County Properties Face the Annual Tax Sale. That's Good News for Homeowners &nbsp;&nbsp; Suburban Chicagoland",
+      "source_query": "\"Kane County\" Illinois · Tax sale / tax deed | \"Will County\" Illinois · Tax sale / tax deed",
+      "id": "4bcaed4abb3594031ec9f086b5a24554868fcbd680be72508f2e37b1402b7a01",
+      "retrieved_at": "2026-12-18T12:44:17.332597+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "Illinois county sheriff sales",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3A%2A.il.us+%28%22sheriff+sale%22+OR+%22foreclosure+sale%22%29+real+estate&hl=en-US&gl=US&ceid=US:en"
+      "title": "Hilton Atlanta's New Owners Land $162M Loan, Plan $18M Facelift After Foreclosure - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHRHN3VqY1U1M29mZG9sdW5mVDBEYjktdHRoSF9HQjdKN09hRFVoRENrc0R0ZWpCcm9BeUtWTjAzY2FVTV8xa2JWb2RkN29WUU93dzNsUDFjWXFvR2NFbUhrYW5KWktsV0ZoblFMMjJYaV9KQjZVb1pObEpCM2tDMFJQR2QzVHdNOEZZVHgwS291ZDVDeE5LdHNJTzhsYUN4TTk2N0ZPSmZtRmti?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Fri, 11 Dec 2026 17:50:05 GMT",
+      "description": "Hilton Atlanta's New Owners Land $162M Loan, Plan $18M Facelift After Foreclosure &nbsp;&nbsp; Hoodline",
+      "source_query": "\"McHenry County\" Illinois · Foreclosure / sheriff sale | \"Lake County\" Illinois · Foreclosure / sheriff sale | \"Kane County\" Illinois · Foreclosure / sheriff sale | \"DuPage County\" Illinois · Foreclosure / sheriff sale | \"Will County\" Illinois · Foreclosure / sheriff sale",
+      "id": "d9c90b8b3fc85c494119abf245ce06bb85dabb86a7161bc83221ee980cd12fb0",
+      "retrieved_at": "2026-12-18T12:44:17.034671+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "Fannie Mae HomePath",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ahomepath.fanniemae.com+Illinois+property&hl=en-US&gl=US&ceid=US:en"
+      "title": "LeVeque Tower Penthouse Fetches $609K After 21 Bids in Downtown Columbus Auction - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEdJUmRPU1VMb3hscm0tUjJRUzJpQ1BQTzFaR3FGdHd2bVFTZXVKMnR0WnhESFNiRmd5Z2lIRk53SEdEeDNjQ0tCMTg5MWEtZ0lIblNVQkFHWWtwb1JNS0QzWlkwMmxYNVZ6bzlPYmdRS3A5TlRhRmhWcVBMbGRhMEl2T3lfQWNjb3NlOVhub3JCZFoxOV81NUtBTW1aZ05XZDRjRi14bHhXNGE3QWc?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "description": "LeVeque Tower Penthouse Fetches $609K After 21 Bids in Downtown Columbus Auction &nbsp;&nbsp; Hoodline",
+      "source_query": "\"Lake County\" Illinois · Auction / REO | \"McHenry County\" Illinois · Auction / REO | \"Kane County\" Illinois · Auction / REO | \"Cook County\" Illinois · Auction / REO | \"DuPage County\" Illinois · Auction / REO | \"Will County\" Illinois · Auction / REO",
+      "id": "d5483978e72bb4b4bcad70d49541abf4982df5c53ed0fc1aeec7d3f2c280aff9",
+      "retrieved_at": "2026-12-18T12:44:17.184261+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "Freddie Mac HomeSteps",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ahomesteps.com+Illinois+property&hl=en-US&gl=US&ceid=US:en"
+      "title": "35 W. Wacker Drive Landlord Faces $236M Foreclosure Suit - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmptT3U1Q0o0MVI0ZnNvRnM3Q1hubnZNM2MyNGRhVVU2c0ZiSml3RFU4MGNTQVZzbmNLR3ZqakdEcGc5UXFYLVI1OHo2cF8xVm5UcXdrVzk3OW5QWnJsRmRhb0x3U3NPellUYXZydC03NGJwX25ObkNiS0pIVm5ibDhsUVg5eW1rWmJ6REx1OEFrcUsxWXFwSWM0X2s4TjYtUDVTT0dYMVY?oc=5",
+      "publisher": "Hoodline",
+      "publisher_url": "https://hoodline.com",
+      "published_at": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "description": "35 W. Wacker Drive Landlord Faces $236M Foreclosure Suit &nbsp;&nbsp; Hoodline",
+      "source_query": "\"Lake County\" Illinois · Foreclosure / sheriff sale | \"Kane County\" Illinois · Foreclosure / sheriff sale | \"DuPage County\" Illinois · Foreclosure / sheriff sale",
+      "id": "cfb718cc2f8a2c71282958857bff391f13d4a1e500853c6d44332e03c7b8b70e",
+      "retrieved_at": "2026-12-18T12:44:17.070758+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     },
     {
-      "feed": "VA acquired properties",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ava.gov+acquired+property+sales+Illinois&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "feed": "USDA property sales",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ausda.gov+Illinois+single+family+housing+REO+property+sale&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "feed": "Public real estate price reductions",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Illinois+house+%22price+reduced%22+OR+%22price+improvement%22&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "feed": "Public FSBO listings",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Illinois+FSBO+homes+for+sale+owner+listed&hl=en-US&gl=US&ceid=US:en"
+      "title": "Illinois tax sales get an overhaul, but how much will homeowners benefit? - Injustice Watch",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNellia3E4Z3hlQ0UxRDA5MGcwQ0syNlI3eGl5c1VEUnJoUHFleWNfRjh3S1NjaGlCWkZlakliMFBNbFd0SEtjRkswcXRWZlZ1Z2pwSlB4WXNsbnVpR3pYTlh4bmwtVDRaMHQxeWZPenFZWERNWGIzeVNtTWF5bzNJNTJsRXhuM3JOOFJTVDVnMUJGTU9IWGRNZmZuRmNLNk0?oc=5",
+      "publisher": "Injustice Watch",
+      "publisher_url": "https://www.injusticewatch.org",
+      "published_at": "Fri, 05 Jun 2026 07:00:00 GMT",
+      "description": "Illinois tax sales get an overhaul, but how much will homeowners benefit? &nbsp;&nbsp; Injustice Watch",
+      "source_query": "\"Cook County\" Illinois · Auction / REO | \"Cook County\" Illinois · Foreclosure / sheriff sale | \"Cook County\" Illinois · Tax sale / tax deed",
+      "id": "5842c61399fb72758fd8628a2adb2b9fe0328e628f955c48375c68a1fb4ee69b",
+      "retrieved_at": "2026-12-18T12:44:17.705835+00:00",
+      "verified": false,
+      "record_type": "public_search_reference"
     }
   ],
-  "items": [],
   "limitations": [
     "Search references may be news articles, stale pages, duplicates, or non-active listings.",
     "No result verifies ownership, seller authority, availability, price, liens, condition, or motivation.",
